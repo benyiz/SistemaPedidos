@@ -1,0 +1,14 @@
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\bin\Debug\net10.0\SistemaPedidos.exe
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\bin\Debug\net10.0\SistemaPedidos.deps.json
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\bin\Debug\net10.0\SistemaPedidos.runtimeconfig.json
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\bin\Debug\net10.0\SistemaPedidos.dll
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\bin\Debug\net10.0\SistemaPedidos.pdb
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.AssemblyInfoInputs.cache
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.AssemblyInfo.cs
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.csproj.CoreCompileInputs.cache
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.dll
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\refint\SistemaPedidos.dll
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.pdb
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\SistemaPedidos.genruntimeconfig.cache
+c:\Users\benru\Desktop\desarrollo\SistemaPedidos\obj\Debug\net10.0\ref\SistemaPedidos.dll
